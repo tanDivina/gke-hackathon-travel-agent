@@ -24,6 +24,8 @@ requires:
   - ledger-db
   path: ../ledger-db/skaffold.yaml
 build:
+  googleCloudBuild:
+    projectId: gke-hackathon-divina
   artifacts:
   - image: ledgerwriter
     context: ../../../

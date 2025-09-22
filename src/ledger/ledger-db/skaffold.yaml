@@ -23,6 +23,8 @@ profiles:
   activation:
   - command: dev
   build:
+    googleCloudBuild:
+      projectId: gke-hackathon-divina
     artifacts:
     - image: ledger-db
       context: .

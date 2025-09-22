@@ -21,6 +21,8 @@ requires:
   - e2e-tests
   path: ../../skaffold-e2e.yaml
 build:
+  googleCloudBuild:
+    projectId: gke-hackathon-divina
   artifacts:
   - image: frontend
     context: .

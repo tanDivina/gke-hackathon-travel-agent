@@ -1,0 +1,16 @@
+apiVersion: skaffold/v4beta1
+kind: Config
+metadata:
+  name: bank-of-anthos
+build:
+  googleCloudBuild:
+    projectId: gke-hackathon-divina
+  artifacts:
+  - image: frontend
+    context: src/frontend
+manifests:
+  rawYaml:
+  - kubernetes-manifests/config.yaml
+  - kubernetes-manifests/frontend.yaml
+deploy:
+  kubectl: {}

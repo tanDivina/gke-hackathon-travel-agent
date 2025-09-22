@@ -16,6 +16,8 @@ kind: Config
 metadata:
   name: e2e-tests
 build:
+  googleCloudBuild:
+    projectId: gke-hackathon-divina
   artifacts:
     - image: e2e-tests
       context: .github/workflows/ui-tests

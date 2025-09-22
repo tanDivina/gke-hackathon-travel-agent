@@ -1,0 +1,8 @@
+apiVersion: skaffold/v3
+kind: Config
+metadata:
+  name: bank-of-anthos
+deploy:
+  kustomize:
+    paths:
+    - kubernetes-manifests

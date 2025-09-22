@@ -19,6 +19,8 @@ metadata:
 profiles:
 - name: development
   build:
+    googleCloudBuild:
+      projectId: gke-hackathon-divina
     artifacts:
     - image: loadgenerator
       context: .

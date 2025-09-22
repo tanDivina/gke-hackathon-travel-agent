@@ -1,0 +1,14 @@
+
+{
+  "user_id": "12345",
+  "current_balance": 5210.55,
+  "transactions": [
+    { "date": "2025-08-15", "amount": -75.50, "description": "Grocery Store" },
+    { "date": "2025-08-14", "amount": -120.00, "description": "Electricity Bill" },
+    { "date": "2025-08-12", "amount": -45.20, "description": "Restaurant Dinner" },
+    { "date": "2025-08-12", "amount": -12.00, "description": "Coffee Shop" },
+    { "date": "2025-08-10", "amount": -250.00, "description": "Shopping Mall" },
+    { "date": "2025-08-05", "amount": -800.00, "description": "Monthly Rent" },
+    { "date": "2025-08-01", "amount": 3500.00, "description": "Paycheck Deposit" }
+  ]
+}

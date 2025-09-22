@@ -24,6 +24,8 @@ requires:
   - accounts-db
   path: ../accounts-db/skaffold.yaml
 build:
+  googleCloudBuild:
+    projectId: gke-hackathon-divina
   artifacts:
   - image: contacts
     context: .
